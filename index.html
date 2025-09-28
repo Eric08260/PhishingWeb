@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Won't Believe What Happened Next!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">VIRAL NEWS</div>
+            <ul>
+                <li><a href="#trending">TRENDING</a></li>
+                <li><a href="#shocking">SHOCKING</a></li>
+                <li><a href="#exclusive">EXCLUSIVE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section with Main Clickbait -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="clickbait-headline">
+                    🚨 DOCTORS HATE HIM! This Simple Trick Will Change Your Life FOREVER!
+                </h1>
+                <div class="urgency-timer">
+                    <p>⏰ OFFER EXPIRES IN:</p>
+                    <div class="countdown" id="countdown">
+                        <span id="hours">23</span>h 
+                        <span id="minutes">59</span>m 
+                        <span id="seconds">59</span>s
+                    </div>
+                </div>
+                <button class="cta-button" onclick="showSecret()">
+                    👆 CLICK HERE TO DISCOVER THE SECRET! 👆
+                </button>
+            </div>
+        </section>
+
+        <!-- Clickbait Articles Grid -->
+        <section class="articles-grid">
+            <h2>🔥 TRENDING NOW 🔥</h2>
+            <div class="grid">
+                <article class="clickbait-card">
+                    <img src="https://via.placeholder.com/300x200/ff6b6b/ffffff?text=SHOCKING" alt="Shocking news">
+                    <h3>You Won't Believe What This Celebrity Did at 3AM!</h3>
+                    <p class="engagement">👀 2.3M views • 💬 45K comments</p>
+                    <button class="read-more" onclick="showClickbait(1)">READ MORE →</button>
+                </article>
+
+                <article class="clickbait-card">
+                    <img src="https://via.placeholder.com/300x200/4ecdc4/ffffff?text=AMAZING" alt="Amazing discovery">
+                    <h3>Scientists Discover This ONE Weird Trick That Big Pharma Doesn't Want You to Know!</h3>
+                    <p class="engagement">👀 1.8M views • 💬 32K comments</p>
+                    <button class="read-more" onclick="showClickbait(2)">READ MORE →</button>
+                </article>
+
+                <article class="clickbait-card">
+                    <img src="https://via.placeholder.com/300x200/45b7d1/ffffff?text=EXCLUSIVE" alt="Exclusive content">
+                    <h3>Local Mom Makes $5000/Month With This Simple Side Hustle!</h3>
+                    <p class="engagement">👀 3.1M views • 💬 67K comments</p>
+                    <button class="read-more" onclick="showClickbait(3)">READ MORE →</button>
+                </article>
+
+                <article class="clickbait-card">
+                    <img src="https://via.placeholder.com/300x200/f7b733/ffffff?text=VIRAL" alt="Viral content">
+                    <h3>This Video Will Make You Question Everything You Know About Reality!</h3>
+                    <p class="engagement">👀 4.7M views • 💬 89K comments</p>
+                    <button class="read-more" onclick="showClickbait(4)">READ MORE →</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <h2>🗣️ WHAT PEOPLE ARE SAYING</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"I couldn't believe it when I first saw this! My mind was completely blown!"</p>
+                    <cite>- Sarah M., 34</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"This changed my entire perspective on life. Everyone needs to see this!"</p>
+                    <cite>- Mike T., 28</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"I've shared this with all my friends. It's absolutely incredible!"</p>
+                    <cite>- Jennifer L., 42</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <h2>🎯 DON'T MISS OUT!</h2>
+            <p>Join 2.3 Million Others Who Have Already Discovered The Secret!</p>
+            <button class="mega-cta" onclick="showFinalMessage()">
+                🚀 GET INSTANT ACCESS NOW! 🚀
+            </button>
+        </section>
+    </main>
+
+    <!-- Modal for clickbait reveal -->
+    <div id="modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">The Secret Revealed!</h2>
+            <p id="modal-text">Congratulations! You've discovered that this is just a demo clickbait website created for educational purposes. Real clickbait often leads to disappointing content, ads, or data collection. Always be skeptical of sensational headlines!</p>
+            <button onclick="closeModal()">Got It!</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Viral News - Educational Demo Site</p>
+        <p>⚠️ This is a demonstration of clickbait techniques for educational purposes only</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
